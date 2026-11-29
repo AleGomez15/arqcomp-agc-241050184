@@ -2,7 +2,7 @@
 
 **Autora:** Alejandra Gómez - 241050184
 **Lab:** 9 - Cola de tareas, alarma 1202 y recuperación
-**Plataforma:** Wokwi + ESP32
+**Plataforma:** Wokwi + ESP32.
 
 ## Funciona
 
